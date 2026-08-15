@@ -1,0 +1,13 @@
+Thermoacoustics Plan
+
+Goal: Learn more about thermoacoustics by building a refrigeration unit with sensors to detect pressure on each side of a stack and temperature at each end of the stack.
+
+Design: Speaker playing sound ~150 hz, tube created to have a standing wave within it, about lambda. Frequency can be tuned to match the length of the tube using software.
+    Place two stacks, with a mid to low conductivity and the ability to let air through about lambda/4 and 3*lambda/4 along the tube.
+    When the air oscllates through the stacks, the side of the stack on the outside (closest to the ends) become hotter and the other side becomes colder.
+    By connecting the hot end of the top stack to the cold end of the bottom stack through copper pipes, the temperature of the cold end of the top stack (referred to now as the "cold" stack) is able to decrease even further, as the hot end of the cold stack transfers its heat to the cold end of the hot stack.
+
+The goal is to measure the pressure lost (and therefore the energy) through each stack while also measuring the temperature of the cold stack. 
+
+Phase 1:
+    Build a stack that is proven to create heat differential.
